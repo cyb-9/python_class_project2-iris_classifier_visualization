@@ -16,6 +16,11 @@ tmp/
 *.tmp
 *.log
 
+# Local experiment report
+Paper/
+outputs/terminal_result.png
+outputs/run_summary.png
+
 # Operating system files
 .DS_Store
 Thumbs.db
