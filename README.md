@@ -17,6 +17,8 @@
 python_class_project2-iris_classifier_visualization/
 ├── main.py                 # 数据准备、模型训练、验证评估和绘图调度
 ├── tasks.py                # 二维与三维可视化函数
+├── data/
+│   └── iris.csv            # 仓库内固定保存的 Iris 原始数据
 ├── requirements.txt        # Python 依赖版本范围
 ├── README.md               # 项目说明
 ├── .gitignore              # Git 忽略规则
@@ -34,7 +36,7 @@ python_class_project2-iris_classifier_visualization/
 
 `main.py` 是运行入口，执行以下流程：
 
-1. 通过 `sklearn.datasets.load_iris()` 加载 Iris 数据集。
+1. 从仓库内的 `data/iris.csv` 加载 Iris 数据集。
 2. 对三分类数据执行分层训练集和验证集划分。
 3. 使用训练集估计标准化参数。
 4. 训练逻辑回归和随机森林并计算验证准确率。
@@ -58,15 +60,9 @@ python_class_project2-iris_classifier_visualization/
 
 ## 数据
 
-项目使用 scikit-learn 内置的 Iris 数据集，无需下载或放置外部数据文件：
+项目将 scikit-learn 发布的 Iris 数据副本保存在 `data/iris.csv`，主程序直接读取该文件，因此克隆仓库后无需额外下载数据。文件首行记录样本数、特征数和类别名称，随后 150 行依次保存 4 个厘米制数值特征与整数类别标签。三个标签 `0`、`1`、`2` 分别对应 setosa、versicolor 和 virginica，每类包含 50 个样本。
 
-```python
-from sklearn.datasets import load_iris
-
-iris = load_iris()
-```
-
-安装 scikit-learn 后即可离线加载该数据集。Iris 包含 150 个样本、4 个数值特征和 3 个类别。
+将数据文件纳入仓库可以固定实验输入，避免运行环境中的数据包差异影响复现。该文件来源于 scikit-learn 的 `datasets/data/iris.csv`，数值内容与 `sklearn.datasets.load_iris()` 一致。
 
 | 实验 | 样本 | 特征 | 单位 |
 | --- | --- | --- | --- |
