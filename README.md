@@ -60,9 +60,8 @@ python_class_project2-iris_classifier_visualization/
 
 ## 数据
 
-项目将 scikit-learn 发布的 Iris 数据副本保存在 `data/iris.csv`，主程序直接读取该文件，因此克隆仓库后无需额外下载数据。文件首行记录样本数、特征数和类别名称，随后 150 行依次保存 4 个厘米制数值特征与整数类别标签。三个标签 `0`、`1`、`2` 分别对应 setosa、versicolor 和 virginica，每类包含 50 个样本。
+Iris数据保存在 `data/iris.csv`，主程序直接读取该文件，因此克隆仓库后无需额外下载数据。文件首行记录样本数、特征数和类别名称，随后 150 行依次保存 4 个厘米制数值特征与整数类别标签。三个标签 `0`、`1`、`2` 分别对应 setosa、versicolor 和 virginica，每类包含 50 个样本。
 
-将数据文件纳入仓库可以固定实验输入，避免运行环境中的数据包差异影响复现。该文件来源于 scikit-learn 的 `datasets/data/iris.csv`，数值内容与 `sklearn.datasets.load_iris()` 一致。
 
 | 实验 | 样本 | 特征 | 单位 |
 | --- | --- | --- | --- |
